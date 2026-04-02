@@ -1,0 +1,7 @@
+Chapter 3: Stereotypes and Attitudes
+
+Core Concept: The "Road to Bias"—how thoughts (stereotypes) lead to feelings (attitudes) and eventually actions (discrimination).
+
+Key Terms: Social Identity Theory (SIT), In-group vs. Out-group, Ageism, Implicit Bias.
+
+App Logic Trigger: Use this if the user mentions "Assuming all older people are [X]" or feels "Out of place" because of their age.
